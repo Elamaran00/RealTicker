@@ -1,0 +1,164 @@
+{
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "company_name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "description": "Apple designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide.",
+      "logo_url": "https://logo.clearbit.com/apple.com"
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software—Infrastructure",
+      "description": "Microsoft develops, licenses, and supports software, services, devices, and solutions worldwide.",
+      "logo_url": "https://logo.clearbit.com/microsoft.com"
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "description": "Alphabet provides online advertising services, cloud services, hardware products, and other services worldwide.",
+      "logo_url": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "ticker": "AMZN",
+      "company_name": "Amazon.com Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "description": "Amazon operates as an online retailer in North America and internationally.",
+      "logo_url": "https://logo.clearbit.com/amazon.com"
+    },
+    {
+      "ticker": "TSLA",
+      "company_name": "Tesla Inc.",
+      "sector": "Automotive",
+      "industry": "Auto Manufacturers",
+      "description": "Tesla designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems.",
+      "logo_url": "https://logo.clearbit.com/tesla.com"
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "description": "NVIDIA provides graphics, and compute and networking solutions in the United States, Taiwan, China, and internationally.",
+      "logo_url": "https://logo.clearbit.com/nvidia.com"
+    },
+    {
+      "ticker": "META",
+      "company_name": "Meta Platforms Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "description": "Meta develops products that enable people to connect and share with friends and family through mobile devices, PCs, and other surfaces.",
+      "logo_url": "https://logo.clearbit.com/meta.com"
+    },
+    {
+      "ticker": "JPM",
+      "company_name": "JPMorgan Chase & Co.",
+      "sector": "Financial Services",
+      "industry": "Banks—Diversified",
+      "description": "JPMorgan Chase operates as a financial services company worldwide.",
+      "logo_url": "https://logo.clearbit.com/jpmorganchase.com"
+    },
+    {
+      "ticker": "JNJ",
+      "company_name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers—General",
+      "description": "Johnson & Johnson researches, develops, manufactures, and sells various products in the healthcare field worldwide.",
+      "logo_url": "https://logo.clearbit.com/jnj.com"
+    },
+    {
+      "ticker": "V",
+      "company_name": "Visa Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "description": "Visa operates as a payments technology company worldwide.",
+      "logo_url": "https://logo.clearbit.com/visa.com"
+    },
+    {
+      "ticker": "WMT",
+      "company_name": "Walmart Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "description": "Walmart operates retail, wholesale, and other units worldwide.",
+      "logo_url": "https://logo.clearbit.com/walmart.com"
+    },
+    {
+      "ticker": "PG",
+      "company_name": "Procter & Gamble",
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "description": "P&G provides branded consumer packaged goods worldwide.",
+      "logo_url": "https://logo.clearbit.com/pg.com"
+    },
+    {
+      "ticker": "MA",
+      "company_name": "Mastercard Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "description": "Mastercard provides transaction processing and other payment-related products and services in the United States and internationally.",
+      "logo_url": "https://logo.clearbit.com/mastercard.com"
+    },
+    {
+      "ticker": "DIS",
+      "company_name": "The Walt Disney Company",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "description": "Disney operates as an entertainment company worldwide.",
+      "logo_url": "https://logo.clearbit.com/disney.com"
+    },
+    {
+      "ticker": "NFLX",
+      "company_name": "Netflix Inc.",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "description": "Netflix provides entertainment services worldwide.",
+      "logo_url": "https://logo.clearbit.com/netflix.com"
+    },
+    {
+      "ticker": "AMD",
+      "company_name": "Advanced Micro Devices",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "description": "AMD operates as a semiconductor company worldwide.",
+      "logo_url": "https://logo.clearbit.com/amd.com"
+    },
+    {
+      "ticker": "INTC",
+      "company_name": "Intel Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "description": "Intel designs, manufactures, and sells computer products and technologies worldwide.",
+      "logo_url": "https://logo.clearbit.com/intel.com"
+    },
+    {
+      "ticker": "CSCO",
+      "company_name": "Cisco Systems Inc.",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "description": "Cisco designs, manufactures, and sells Internet Protocol-based networking and other products related to the communications and IT industry.",
+      "logo_url": "https://logo.clearbit.com/cisco.com"
+    },
+    {
+      "ticker": "ADBE",
+      "company_name": "Adobe Inc.",
+      "sector": "Technology",
+      "industry": "Software—Infrastructure",
+      "description": "Adobe provides digital marketing and media solutions worldwide.",
+      "logo_url": "https://logo.clearbit.com/adobe.com"
+    },
+    {
+      "ticker": "CRM",
+      "company_name": "Salesforce Inc.",
+      "sector": "Technology",
+      "industry": "Software—Application",
+      "description": "Salesforce provides customer relationship management technology that brings companies and customers together worldwide.",
+      "logo_url": "https://logo.clearbit.com/salesforce.com"
+    }
+  ]
+}
