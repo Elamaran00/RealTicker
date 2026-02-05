@@ -4,7 +4,7 @@ A web application that analyzes stock trends using AI and provides investment in
 
 ## Features
 - Top 10 stocks display with sorting (Volume/Growth/Market Cap)
-- 6-month historical price charts (Line & Candle)
+- 6-month historical price charts 
 - AI-powered analysis using HuggingFace LLM
 - Risk assessment and investment suggestions
 - Market trends and sector analysis
